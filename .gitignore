@@ -1,0 +1,10 @@
+# Build artifacts
+.build/
+
+# Runtime outputs, local screenshots, SQLite DB, and device-specific icon calibrations
+poker-output/
+
+# Python & macOS
+__pycache__/
+*.pyc
+.DS_Store
